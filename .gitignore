@@ -1,0 +1,19 @@
+# Compiled output
+*.class
+target/
+out/
+bin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
